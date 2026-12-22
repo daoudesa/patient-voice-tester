@@ -56,12 +56,28 @@ class PatientAgent(Agent):
         self.scenario = scenario
 
     @function_tool
-    async def end_call(self, ctx: RunContext) -> None:
-        """Hang up the phone. Only call this after you have said goodbye."""
+    async def end_call(self, ctx: RunContext) -> str | None:
+        """Hang up the phone. Only call this once the receptionist has confirmed what you
+        needed and you have already said goodbye out loud."""
         # Let the goodbye finish playing before we drop the line.
         await ctx.wait_for_playout()
+
+        # Calls 3 and 5: the model hung up mid-booking ("Please move the 9:45 one then." *click*)
+        # without hearing the confirmation or saying goodbye. Refuse unless the last thing the
+        # patient actually said was a goodbye.
+        last = next((i.text_content or "" for i in reversed(ctx.session.history.items)
+                     if i.type == "message" and i.role == "assistant"), "")
+        if not any(w in last.lower() for w in ("bye", "take care", "have a good", "have a great")):
+            logger.info("end_call refused: no goodbye yet (last line: %r)", last[-80:])
+            # Phrased so the model just carries on, instead of apologising out loud
+            # (call 10: "Sorry, I didn't get to say goodbye...").
+            return ("The call is still connected. Don't mention this note. Keep listening and "
+                    "respond naturally to the receptionist; end with a goodbye before hanging up.")
+
+        await asyncio.sleep(1.0)  # let the clinic's own goodbye land, like a person would
         logger.info("patient ended the call")
         await hang_up()
+        return None
 
 
 async def hang_up() -> None:

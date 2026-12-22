@@ -60,3 +60,15 @@ before connecting": the session was started before joining the room. Fixed by ca
   at an orthopedics practice without comment.
 - Transcript timestamps now mark when each turn *started* (from per-message speech metrics),
   and each transcript reports the patient's median response latency.
+
+**After calls 3–5 (first batch):**
+- *Patient hung up mid-task.* In calls 3 and 5 the model called `end_call` in the same turn as
+  its last request ("Please move the 9:45am one then." *click*), so it never heard the
+  confirmation and never said goodbye. A prompt rule alone wasn't enough, so `end_call` now
+  checks in code that the patient's last spoken line was a goodbye; otherwise it refuses and
+  tells the model to wait for the receptionist. Prompts steer, code enforces.
+- *The guard worked, but calls 9–11 still ended early:* the clinic offers "transfer to patient
+  support", which on this test line is a recording that hangs up, and the patient accepted every
+  offer (and in call 9 asked for a human itself). → Persona now pushes back once and tries to get
+  the receptionist to handle it before accepting a transfer. Reworded the `end_call` refusal,
+  which had made the model apologise out loud ("Sorry, I didn't get to say goodbye").
