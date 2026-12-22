@@ -1,0 +1,12 @@
+livekit==1.2.1
+livekit-agents==1.9.6
+livekit-api==2.0.1
+livekit-blingfire==1.2.1
+livekit-local-inference==0.3.2
+livekit-plugins-deepgram==1.9.6
+livekit-plugins-openai==1.9.6
+livekit-plugins-silero==1.9.6
+livekit-plugins-turn-detector==1.9.6
+livekit-protocol==2.0.1
+openai==3.74.1
+python-dotenv==1.2.4
