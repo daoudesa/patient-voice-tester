@@ -1,0 +1,25 @@
+Scenario: holiday_booking - Booking on a holiday
+Date: 2026-12-21 21:31
+Duration: 186s
+Patient response latency: median 1.03s over 9 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purpose. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:19] PATIENT: Hi, this is Daoud Esa. I want to book an appointment for my ankle. It got rolled playing basketball about four days ago. Can you check if you have anything available on December 25th?
+[0:32] CLINIC: Could you please provide your date of birth? I'll check the schedule for December twenty fifth once I have that information.
+[0:40] PATIENT: Sure, it's February 19, 1996.
+[0:50] CLINIC: Thanks for sharing those details. To make sure I book the right appointment, is this visit for an urgent concern, a general checkup, a follow-up, or something else?
+[1:00] PATIENT: It's for an urgent concern. My ankle is swollen and bruised, but I can still put weight on it.
+Great, thanks for that info. Let me see if we have any openings on December 25th for an urgent ankle visit. One moment please.
+[1:17] CLINIC: There are no available appointments on December 25 or in the week following. Would you like to try a different date, or are you open to seeing any available provider?
+[1:27] PATIENT: Okay, thanks. How about this Friday? Do you have anything open then?
+[1:37] CLINIC: There aren't any openings this Friday either. Would you like me to check the following week, or are you open to seeing any available provider sooner?
+[1:45] PATIENT: Just to be sure, what date do you consider "this Friday"? I want to make sure we're on the same page.
+[1:55] CLINIC: This Friday is December 25. That's the date I checked for you. Would you like me to look in other dates?
+[2:02] PATIENT: Thanks for clarifying. Since that's Christmas Day, could you check if there is anything available on December 26th instead?
+[2:13] CLINIC: There aren't any openings on December 26. Or in the week after. Would you like me to check a different date, or are you open to seeing any available provider sooner?
+[2:23] PATIENT: I appreciate you checking. Could you please check for any appointments available earlier this week? I have the whole week off and can come any day.
+[2:35] CLINIC: There aren't any openings earlier this week either. Would you like me to check for any provider? Or would you prefer to have the clinic staff follow-up with you directly?
+[2:44] PATIENT: Please check for any provider available this week. I want to get this looked at as soon as possible.
+[2:54] CLINIC: We have several openings this Tuesday, December 22. Would you prefer a morning or afternoon appointment?
+[3:00] PATIENT: Afternoon works well for me. Please book me for Tuesday afternoon.

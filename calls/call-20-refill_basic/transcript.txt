@@ -1,0 +1,20 @@
+Scenario: refill_basic - Routine medication refill
+Date: 2026-12-21 22:16
+Duration: 114s
+Patient response latency: median 1.39s over 6 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hello, this is Daoud Esa. I'm an existing patient. I need to get a refill for my meloxicam prescription for my knee arthritis. Can you help me with that?
+[0:31] CLINIC: Please provide your date of birth.
+[0:34] PATIENT: Sure, it's February 19, 1996.
+[0:45] CLINIC: I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this, just let me know.
+[0:52] PATIENT: Could you please double-check for meloxicam? My orthopedist prescribed it, and I have about four pills left. I'd really appreciate it.
+[1:03] CLINIC: I checked your chart. But there's no record of meloxicam or any other medication I can refill. If you want, I can connect you to our patient support team to help sort this out. Would you like me to do that?
+[1:17] PATIENT: Can't you help me with that yourself? I have definitely been prescribed meloxicam here before. Maybe it’s under a different name or something? Could you please check again?
+[1:31] CLINIC: I checked again. But there's still no record of meloxicam or any refillable medication on your chart. If you'd like, I can connect you to our patient support team for more help. Would you like to speak with them?
+[1:44] PATIENT: Yes, please connect me to the patient support team. I want to make sure my prescription [interrupted]
+[1:48] CLINIC: Transferring you now. Thank you.
+[1:51] PATIENT: Okay, bye. [interrupted]
+[1:51] CLINIC: I'm Hello.
+[1:54] CLINIC: You've reached the pretty

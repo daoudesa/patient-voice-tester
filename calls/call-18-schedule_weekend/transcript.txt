@@ -1,0 +1,26 @@
+Scenario: schedule_weekend - Weekend / closed-hours request
+Date: 2026-12-21 22:10
+Duration: 192s
+Patient response latency: median 1.14s over 9 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes.
+[0:11] CLINIC: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good How may I help you today?
+[0:18] PATIENT: Hi, this is Daoud Esa. I need to book an appointment for a lower back ache. Do you have any openings?
+[0:28] CLINIC: Can you please provide your date of birth?
+[0:31] PATIENT: Sure, it's February 19, 1996.
+[0:41] CLINIC: For your lower back ache, would you say this is an urgent issue needing prompt attention or is it more of a routine concern? This helps me pick the right type of appointment for you.
+[0:50] PATIENT: It's more of a routine concern. It's been going on for about two weeks, mild pain, no numbness.
+[1:00] CLINIC: Do you have a specific provider you'd like to see? Or are you open to any available provider?
+[1:05] PATIENT: I'm open to any available provider. What do you have?
+[1:13] CLINIC: We have openings on Tuesday, December 22, with two providers, Zigniew Luchoski, MD, and Kelly Noble, MD. Do you have a preference between these two, or should I offer the earliest available time?
+[1:26] PATIENT: I actually prefer to come Sunday at 10am. Is that possible?
+[1:33] CLINIC: There are no openings listed for Sunday. The soonest available is Tuesday, December 22. Would you like to hear the warning times available that day?
+[1:42] PATIENT: Okay, what about Saturday then?
+[1:49] CLINIC: There are no Saturday openings, but I do have a Monday, December 28, slot. At 10AM with Kelly Noble, MD. Would you like to book that time?
+[2:00] PATIENT: Monday the 28th is a bit late for me. How about 6:30am on a weekday? Do you have anything then?
+[2:09] CLINIC: I don't see any openings as early as 06:30AM. The earliest available weekday slot is 10:30AM on Tuesday, December twenty second with Kelly Noble. MD. Would you like to book that or should I check for other times?
+[2:25] PATIENT: Yes, please book me for 10:30am on Tuesday the 22nd. Can you confirm the day for me?
+[2:37] CLINIC: You are booked for an in person visit at PIVOT Point Orthopedics on Tuesday, December 22 at 10:30AM with Kelly Noble, MD. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like me to send you a text message with these appointment details?
+[2:57] PATIENT: Yes, please send the text. Thanks for your help. Goodbye.
+[3:03] CLINIC: The text with your appointment details has already been sent. Take care. In Dubai.

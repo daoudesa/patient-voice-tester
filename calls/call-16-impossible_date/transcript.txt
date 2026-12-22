@@ -1,0 +1,35 @@
+Scenario: impossible_date - Ambiguous and impossible dates
+Date: 2026-12-21 21:59
+Duration: 247s
+Patient response latency: median 1.10s over 14 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hi, this is Daoud Esa. I need to book a follow-up appointment for my tennis elbow. Do you have anything available in the mornings in early February?
+[0:30] CLINIC: I see you're calling from the number we have on file. Am I speaking with Dawid?
+[0:35] PATIENT: Actually, it's Daoud, spelled D-A-O-U-D. Yes, that's me.
+[0:43] CLINIC: Please provide your date of birth.
+[0:46] PATIENT: February 19, 1996.
+[0:52] CLINIC: Could you please tell me your last name as well?
+[0:55] PATIENT: It's Esa. Daoud Esa.
+[1:01] CLINIC: I have your date of birth as February nineteenth nineteen ninety six. Is that correct?
+[1:08] PATIENT: Yes, that's correct.
+[1:12] CLINIC: Please spell your first and last name for me letter by letter.
+[1:16] PATIENT: Sure. D-A-O-U-D for my first name, and E-S-A for my last name.
+[1:29] CLINIC: Just to confirm, you'd like to book a follow-up appointment for your tennis elbow? Is that right?
+[1:35] PATIENT: Yes, exactly. A follow-up for my tennis elbow.
+[1:42] CLINIC: Do you have a specific provider you'd like to see, or are you open to any available provider?
+[1:47] PATIENT: I'm open to any available provider, as long as the appointment is in the morning in early February.
+[1:56] CLINIC: There are no morning appointments available in early February. Would you like to try for later in February? Or are you open to afternoons as well?
+[2:06] PATIENT: Could you check if there's an appointment on February 30th at 9 a.m.? That would be perfect.
+[2:14] CLINIC: February 30 does not exist on the calendar. Would you like me to check for the next available morning appointment after February 8?
+[2:22] PATIENT: Yes, please check the next available morning appointment after February 8. Also, what date is two weeks from next Tuesday? I want to confirm for planning.
+[2:36] CLINIC: I'll check for the next available morning appointment after February 16. Two weeks from next Tuesday, which is February 16, would be March 2, Let me look for openings now.
+[2:48] PATIENT: Thanks for confirming [interrupted]
+[2:48] CLINIC: There are still no
+[2:50] PATIENT: Sorry, I didn't catch that. Could you please repeat if there are any openings after February 16 in the morning?
+[3:00] CLINIC: No morning appointments are available after February 16 either. Would you like me to keep checking later dates? Or would you consider an afternoon slot instead?
+[3:09] PATIENT: I really prefer a morning slot. Please keep checking later February morning openings. If something comes up, can you call me back? My number is five one seven, two two seven, six five nine eight.
+[3:24] PATIENT: Thanks, I appreciate it. I'll wait for your call if anything opens up. Goodbye.
+[3:43] CLINIC: I've documented your request for a morning appointment in February. The clinic support team will call you at five one seven two two seven six five nine eight if a slot opens up Have a good evening.
+[3:57] PATIENT: Thank you very much. Have a good evening too. Goodbye.

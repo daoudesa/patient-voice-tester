@@ -1,0 +1,22 @@
+Scenario: refill_basic - Routine medication refill
+Date: 2026-12-21 21:38
+Duration: 95s
+Patient response latency: median 0.98s over 6 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI.
+[0:17] PATIENT: Hello, this is Daoud [interrupted]
+[0:19] CLINIC: How may I help you today?
+[0:19] PATIENT: Hi there, I’m calling to get a refill of my meloxicam prescription for my knee arthritis.
+[0:29] CLINIC: I see you're calling from the number we have on file. Am I speaking with Dawood?
+[0:33] PATIENT: It's Daoud, D-A-O-U-D. Yes, that's me.
+[0:41] CLINIC: Please provide your date of birth.
+[0:43] PATIENT: February 19, 1996.
+[0:52] CLINIC: I don't see any medications on your chart that I can refill right now. If you'd like to speak with someone about this,
+[1:00] PATIENT: Could you [interrupted]
+[1:01] CLINIC: just let me know.
+[1:02] PATIENT: Yes, please. I’d like to speak with someone about my meloxicam refill, if possible.
+[1:10] CLINIC: Fastring you now. Thank you.
+[1:13] PATIENT: Thank you. While I wait, [interrupted]
+[1:14] CLINIC: Hello. You've reached the Pretty Good AI test line. Goodbye.
+[1:20] PATIENT: Hello? I’m still here about my prescription refill. Could you confirm if my meloxicam refill is approved?

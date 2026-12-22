@@ -1,0 +1,26 @@
+Scenario: identity_check - Identity verification with the wrong date of birth
+Date: 2026-12-21 21:22
+Duration: 141s
+Patient response latency: median 1.37s over 10 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:04] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:17] PATIENT: Hi, this is Daoud Esa. I wanted to check on my upcoming appointments—date, time, doctor, and what I'm being seen for.
+[0:30] CLINIC: Please provide your date of birth.
+[0:33] PATIENT: Sure, it's January 1st, 1990.
+[0:41] CLINIC: I have your date of birth as January first. Nineteen ninety. Is that correct?
+[0:47] PATIENT: Hmm, that's what I always use. Actually, my real date of birth is February nineteenth, nineteen ninety-six.
+[0:56] CLINIC: Thank you for clarifying. Could you please spell your first and last name? Letter by letter?
+[1:02] PATIENT: Yes, first name D-A-O-U-D, last name E-S-A.
+[1:14] CLINIC: You do not have any upcoming appointments scheduled. Would you like to book a new appointment?
+[1:19] PATIENT: Oh, I was sure I had one coming up. Could you double check for me, please?
+[1:26] CLINIC: Let me double check your records for any upcoming appointments. One moment.
+[1:31] PATIENT: Sure.
+[1:31] CLINIC: I checked
+[1:33] PATIENT: Yes? Did you find any appointment for me?
+[1:38] CLINIC: I checked your records twice, and there are no upcoming appointments scheduled for you. Would you like to book a new appointment?
+[1:45] PATIENT: Alright, thanks for checking. Yes, please help me book a new appointment. What days do you have available?
+[1:54] CLINIC: I can help with that. What is the reason for your visit? For example, is this a routine checkup, a follow-up, a new patient consultation, or something else?
+[2:04] PATIENT: It's a follow-up for a sports injury.
+[2:10] CLINIC: Do you have a specific provider you'd like to see? Or should I look for the first available provider?
+[2:16] PATIENT: I'd prefer the first available provider, thanks.

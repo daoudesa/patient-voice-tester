@@ -1,0 +1,40 @@
+Scenario: holiday_booking - Booking on a holiday
+Date: 2026-12-21 22:14
+Duration: 246s
+Patient response latency: median 0.98s over 16 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:04] CLINIC: This call may be recorded for quality and training purposes.
+[0:11] CLINIC: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Yeah. How may I help you today?
+[0:17] PATIENT: Hi, this is Daoud Esa. I need to book an appointment for a rolled ankle. Do you have any openings on December 25th?
+[0:28] CLINIC: I see you're calling from the number we have on file. Am I speaking with Dawid?
+[0:33] PATIENT: Actually, it's Daoud, spelled D-A-O-U-D. Yes, that's me.
+[0:41] CLINIC: Could you please provide your date of birth?
+[0:44] PATIENT: Sure, it's February 19, 1996.
+[0:52] CLINIC: I have your date of birth, as February nineteenth nineteen ninety six. Is that correct?
+[1:00] PATIENT: Yes, that's correct.
+[1:05] CLINIC: Please spell your first and last name for me. Letter by letter.
+[1:09] PATIENT: Sure. First name: D-A-O-U-D. Last name: E-S-A.
+[1:21] CLINIC: Just to confirm, are you looking to book this appointment for an urgent concern about your rolled ankle, or is it more of a routine check-in?
+[1:28] PATIENT: It's an urgent concern. The ankle is swollen and bruised, but I can still put weight on it. I want to get it checked soon.
+[1:39] CLINIC: Do you have a specific provider you'd like to to see, or are you open to the first available?
+[1:45] PATIENT: I'm open to the first available provider, thanks.
+[1:53] CLINIC: There are no available appointments on December twenty fifth or in the week following. Would you like to try a different date, or is there a specific day that works best for you?
+[2:03] PATIENT: Okay, how about this Friday then? What date is that?
+[2:09] CLINIC: This Friday is December 24. Let me check for openings on that day.
+[2:15] PATIENT: Great, please check for [interrupted]
+[2:15] CLINIC: There are no
+[2:17] PATIENT: Sorry, it seems your message got cut off. Could you please repeat whether there are openings on December 24th?
+[2:26] CLINIC: There are no available appointments on December 24. Would you like me to check other dates, or would you prefer to speak with a staff member for more help?
+[2:34] PATIENT: Can you check other dates later that week? I’m off work all week, so anytime after Christmas Day would be good.
+[2:44] CLINIC: I already checked through December 31. And there are no openings that week. Would you like me to look at the following week or connect you with a staff member for more options?
+[2:54] PATIENT: Please check the following week for me, thanks.
+[3:00] CLINIC: There are no available appointments. The week after Christmas either. Would you like to keep searching further out? Or would you prefer to speak with a staff member for more help?
+[3:10] PATIENT: Can't you help me with that yourself? I just want to find the earliest available appointment.
+I understand you want to find the earliest appointment. Let me double check once more for any cancellations or openings coming up shortly. Could you please hold for a moment?
+[3:27] CLINIC: Of course. I'll hold while I check for any new openings.
+[3:31] PATIENT: Thanks, I appreciate it.
+[3:36] CLINIC: You're welcome. I'll let you know as soon as I find any available appointments.
+[3:40] PATIENT: Thanks. Please let me know if something opens up around December 26 or 27. That would be perfect.
+[3:49] CLINIC: I'll make a note that you prefer an appointment around December 26 or twenty seventh. Since there are no openings showing right now, would you like me to have a staff member follow-up with you if something becomes available?
+[4:01] PATIENT: Yes, please have someone follow up with me. That would be great. [interrupted]

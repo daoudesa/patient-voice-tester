@@ -72,3 +72,25 @@ before connecting": the session was started before joining the room. Fixed by ca
   offer (and in call 9 asked for a human itself). → Persona now pushes back once and tries to get
   the receptionist to handle it before accepting a transfer. Reworded the `end_call` refusal,
   which had made the model apologise out loud ("Sorry, I didn't get to say goodbye").
+
+**Re-runs (calls 17–21) and a finding about our own bot:**
+- Re-ran the five calls that had ended badly. All five now end properly or push back on transfers
+  ("Can't you help me with that yourself?"), and two of them surfaced new clinic bugs.
+- While verifying a suspected clinic "spelling loop" (call 21) with a second STT model, I found
+  our bot's audio was cut off mid-spelling every time: the pauses between spelled letters let the
+  clinic start talking, which interrupted our TTS. Testing Aura-2 offline also showed hyphenated
+  double letters get merged ("M-I-T-C-H-E-L-L" → "…E-L"). The persona now spells with commas, which
+  fixed the merge in testing. The cut-off itself is still open (see below), and I dropped the
+  "spelling loop" from the bug report because the clinic genuinely never heard the full name.
+
+**Measured latency:** across 185 patient turns, median 1.10 s and p90 1.57 s from the clinic
+finishing speaking to the patient starting (includes the 0.8 s endpointing wait, STT finalization,
+LLM first token and TTS first audio).
+
+**Known limitations / next steps:** the patient still occasionally cuts in during the clinic's
+pauses (the 0.8 s endpointing is a tradeoff against latency); spelled-out letters can be cut off
+when the clinic starts talking; the 4-minute safety stop can end a long call mid-sentence; and most
+persona behavior is prompt-driven, so it's probabilistic. With more time: context-dependent
+endpointing (wait longer after "let me check…"), more rules enforced in code like the hang-up
+guard, repeated runs per scenario, and having `analyze.py` automatically cross-check its leads
+against the second STT.

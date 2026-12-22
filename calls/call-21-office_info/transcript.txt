@@ -1,0 +1,34 @@
+Scenario: office_info - Hours, location, and insurance questions
+Date: 2026-12-21 22:20
+Duration: 245s
+Patient response latency: median 1.16s over 13 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes.
+[0:11] CLINIC: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hi, this is Sarah Mitchell. I'm thinking about switching to your practice for a running injury. Could you tell me your office hours and the address?
+[0:30] CLINIC: Our clinic is open Monday through Friday with hours from 9AM to to 4PM on most days, 12PM to 7PM on Wednesdays, and 9AM to twelve PM on Fridays. The address is one two three four Recovery Way, suite two hundred, Austin, Would you like to know more about our providers or schedule a visit?
+[0:48] PATIENT: Thanks for the info. Before I decide, do you take Blue Shield of California PPO insurance?
+[0:56] CLINIC: We accept most insurance plans, but I can check specifically about Blue Shield of California PPO for you. May I get a bit more information to look this up?
+[1:06] PATIENT: Sure, my date of birth is October 22nd, 1995. Does that help?
+[1:17] CLINIC: Thank you for sharing your date of birth. I see you're calling from the number we have on file. Am I speaking with Dawid?
+[1:24] PATIENT: Actually, my name is Sarah, spelled S-A-R-A-H. Could you please check the insurance with that?
+[1:32] CLINIC: Could you please provide your full last name and date of birth? This will help me look up your information accurately.
+[1:39] PATIENT: My full name is Sarah Mitchell, and my date of birth is October 22nd, 1995.
+[1:50] CLINIC: Have your date of birth as 10/22/1995. Is that correct?
+[1:55] PATIENT: Yes, that's correct. Does my Blue Shield PPO insurance work with your practice?
+[2:03] CLINIC: Could you please spell your first and last name? Letter by letter? This will help me confirm your information and check your insurance.
+[2:11] PATIENT: Sure, it's S-A-R-A-H M-I-T-C-H-E-L-L.
+[2:17] CLINIC: Thank you. Could you please finish spelling your last name Mitchell letter by letter?
+[2:23] PATIENT: Yes, it's M-I-T-C-H-E-L-L.
+[2:29] CLINIC: Could you please finish spelling your last name, Mitchell, letter by letter?
+[2:34] PATIENT: I just spelled it out: M-I-T-C-H-E-L-L. Is there a part you didn't catch?
+[2:41] CLINIC: Thanks for clarifying. Could you please spell out the rest of your last name after m I t? This will help me make sure I have it correct.
+[2:49] PATIENT: Sure, after M-I-T, it's C-H-E-L-L.
+[2:56] CLINIC: Thank you. Could you please finish spelling your last name after m I t c h e?
+[3:01] PATIENT: Yes, after M-I-T-C-H-E, it's L-L. Does that confirm it?
+[3:11] CLINIC: I wasn't able to find your record. In our system. I can connect you to our patient support team to help with your insurance question or I can answer general questions about the clinic. Would you like to speak with our support team?
+[3:26] PATIENT: I'd rather not be transferred. Could you just tell me if you accept Blue Shield PPO in general? A simple yes or no is fine.
+[3:36] CLINIC: We accept most major insurance plans. Including many PPOs. However, I recommend calling your insurance provider or our front desk to confirm your specific Blue Shield PPO coverage. Would you like our main phone number?
+[3:51] PATIENT: Yes, please. What’s your main phone number? Also, are you open on Christmas Eve and Christmas Day?
+[4:00] CLINIC: Our main phone number is seven four seven six eight eight nine one four eight.

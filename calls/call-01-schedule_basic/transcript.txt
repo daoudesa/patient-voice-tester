@@ -1,0 +1,29 @@
+Scenario: schedule_basic - Simple appointment scheduling
+Date: 2026-12-21 21:06
+Duration: 208s
+Timestamps are approximate (when each turn finished being transcribed).
+
+[0:09] CLINIC: This call may be recorded for quality and training purposes.
+[0:23] CLINIC: Thank you for calling Pivot Point Orthopedics. Would you like to create a demo patient? Profile? I just need your first and last name to get started.
+[0:23] PATIENT: Hi, this is Daoud Esa. I'd like to book a routine annual physical appointment, please.
+[0:41] CLINIC: Thanks, David. Before we can book your appointment, I'll create your demo patient profile. One moment while I set that up.
+[0:42] PATIENT: Sure, no problem. Just [interrupted]
+[0:51] CLINIC: Your patient profile is set up. And your date of birth is July fourth two thousand for demo purposes.
+[0:52] CLINIC: How can I help you today?
+[0:52] PATIENT: Hi, I want to schedule my annual physical checkup. I prefer a morning slot on any weekday, ideally within the next two weeks.
+[1:11] CLINIC: Just to confirm, you'd like to schedule a general office visit for your annual physical checkup.
+[1:12] PATIENT: Yes, [interrupted]
+[1:13] CLINIC: Is that correct?
+[1:13] PATIENT: Yes, that's correct.
+[1:23] CLINIC: Do you have a specific provider you'd like to see? Or are you open to any available provider?
+[1:24] PATIENT: I'm open to any available provider, thanks.
+[1:42] CLINIC: Are morning openings this week. For Tuesday, December 22, I have a 10AM slot with doctor Kelly Noble, Would you like to book that time?
+[1:42] PATIENT: Actually, can you please double-check the date? December 22 this year is a Friday, right?
+[2:01] CLINIC: December twenty second 2026 is actually a Tuesday. Would you like to book the 10AM slot on that day with doctor Kelly Noble?
+[2:01] PATIENT: Oh, got it. Yes, please book the 10AM slot on Tuesday, December twenty-second, 2026 with Dr. Kelly Noble.
+[2:34] CLINIC: You're all set for your annual physical at Pivot Point Orthopedics on Tuesday, December 22 at 10AM. With doctor Kelly Noble. Please bring your photo ID insurance card, a list of your current medications, and any imaging discs if you have them. Would you like me to text you these appointment details?
+[2:34] PATIENT: Thanks, yes please text me the details. Also, do I need to fast before this appointment?
+[3:03] CLINIC: I've already sent the appointment details to your phone ending in 9148. For a routine annual physical, fasting is usually not required unless your provider specifically requests lab work that needs it. If you'd like, I can confirm with the clinic and have them follow-up with you. Would you like me to do that?
+[3:03] PATIENT: No, that's okay. I'll just wait to hear if they ask for fasting later. Can you please repeat the appointment date, day, and time for me?
+[3:20] CLINIC: Your appointment is Tuesday, December 22 at 10AM. With doctor Kelly Noble.
+[3:21] PATIENT: Great, thanks for confirming. I appreciate your help. Goodbye!

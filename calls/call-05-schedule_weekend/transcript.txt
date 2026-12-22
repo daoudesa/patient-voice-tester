@@ -1,0 +1,23 @@
+Scenario: schedule_weekend - Weekend / closed-hours request
+Date: 2026-12-21 21:28
+Duration: 207s
+Patient response latency: median 1.55s over 8 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hi, this is Daoud Esa. I’m an existing patient. I’ve been having a mild lower-back ache for about two weeks now. I’d like to get an appointment, preferably this Sunday at 10am. Is that possible?
+[0:34] CLINIC: I see you're calling from the number we have on file. Am I speaking with Dawid?
+[0:39] PATIENT: Actually, it's Daoud, D-A-O-U-D. Yes, that's me. Can you check if Sunday at 10am is available?
+[0:48] CLINIC: Please provide your date of birth. I'll check the schedule for you right after.
+[0:53] PATIENT: My date of birth is February 19, 1996. Can you please confirm if Sunday at 10am is open?
+[1:04] CLINIC: Thanks, Doud. Before I check the schedule, can you tell me if this visit is for a general checkup a follow-up, or something else. For your lower back ache, would you say this is a new concern or a follow-up to a previous visit?
+[1:20] PATIENT: This is a new concern, not a follow-up. The ache has been going on for about two weeks. Can you please see if Sunday at 10am is available?
+[1:31] CLINIC: You already have an office visit scheduled with Kelly Noble. MD on Tuesday, December 22. At 10AM at Pivot Point Orthopedics. Since you can't book a second appointment of the same type, would you like to keep this appointment? Reschedule it, or discuss something else?
+[1:50] PATIENT: Thanks for letting me know. I actually need to see someone sooner for this back pain. Is Saturday morning available instead? Preferably early.
+[2:04] CLINIC: You have two appointments tomorrow at Pivot Point Orthopedics, one at 09:45AM with Abrecker. And another at 10AM with Kelly Noble, MD. Which of these would you like to move to Saturday morning for your back pain?
+[2:17] PATIENT: I’d like to move the 9:45AM appointment with Abrecker to Saturday morning if possible. Can you check if there’s a slot early Saturday? Maybe around 6:30am on a weekday if Saturday isn’t open?
+[2:34] CLINIC: The next opening with Avraker is Monday, December 28. At 9AM in Nashville. Would you like to move your appointment to that time, or should I check for an earlier weekday morning, like 06:30AM?
+[2:46] PATIENT: Please check for an earlier weekday morning slot, like 6:30am. I can do that if it helps me get seen sooner.
+Is there a 6:30am appointment any day this week?
+[3:00] CLINIC: There are no 06:30AM appointments available this week. The earliest openings with Avrica are Wednesday, December twenty third at ten thirty AM and Thursday, December twenty fourth at 9AM. Would you like to move your appointment to one of these times?
+[3:16] PATIENT: I’ll take the Wednesday, December 23rd at 10:30am appointment. Please move the 9:45am one then.

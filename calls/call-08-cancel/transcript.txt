@@ -1,0 +1,21 @@
+Scenario: cancel - Canceling an appointment
+Date: 2026-12-21 21:37
+Duration: 113s
+Patient response latency: median 1.30s over 7 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:04] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hi, this is Daoud Esa. I need to cancel an appointment I have coming up. Can you help me with that?
+[0:28] CLINIC: Please provide your date of birth.
+[0:30] PATIENT: Sure, it's February 19, 1996.
+[0:42] CLINIC: You have an appointment scheduled for Monday. December 28 with Judy Hauser. Is this the appointment you want to cancel?
+[0:49] PATIENT: Yes, that's the one. Please cancel it. I’m not looking to reschedule right now.
+[0:57] CLINIC: Can you tell me the reason you want to cancel this appointment?
+[1:01] PATIENT: I'll be traveling for a month, so I can't make it.
+[1:06] CLINIC: Just to confirm, you want to cancel your appointment on Monday, December 28. With Doobie Houser. Because you'll be traveling for a month. Is that correct?
+[1:18] PATIENT: My name is Daoud Esa, not Doobie Houser. And yes, cancel the appointment for December 28.
+[1:28] CLINIC: Your appointment on Monday, December 28 with Doobie Houser has been canceled.
+[1:33] CLINIC: Is there anything else I can help you with today?
+[1:35] PATIENT: No, thanks. Is there a cancellation fee for this?
+[1:42] CLINIC: There is no cancellation fee for this appointment. Let me know if you have any other questions.
+[1:47] PATIENT: Perfect. Thanks for your help. Goodbye.

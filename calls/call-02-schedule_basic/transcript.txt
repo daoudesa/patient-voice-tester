@@ -1,0 +1,25 @@
+Scenario: schedule_basic - Simple appointment scheduling
+Date: 2026-12-21 21:16
+Duration: 184s
+Patient response latency: median 1.03s over 9 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pindit Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hi, this is Daoud Esa. I need to book a first appointment for some right knee pain that's been bothering me since a hike three weeks ago. Do you have any morning openings in the next two weeks?
+[0:33] CLINIC: I see you're calling from the number we have on file. Am I speaking with Dawid?
+[0:38] PATIENT: It's Daoud, spelled D-A-O-U-D. Yes, that's me.
+[0:45] CLINIC: Please provide your date of birth.
+[0:48] PATIENT: My date of birth is February 19, 1996.
+[0:58] CLINIC: Thanks, Dawid. Just to confirm, since this is your first appointment with us for right knee pain, would you say this is a new patient consultation, or are you looking for a general office visit?
+[1:10] PATIENT: It's a new patient consultation for the right knee pain, please.
+[1:17] CLINIC: Do you have a specific provider you'd like to see? Or are you open to the first available?
+[1:23] PATIENT: I’m open to the first available in the mornings, any weekday works.
+[1:31] CLINIC: I found several morning openings next week. The soonest is Tuesday, December 22 at 09:45AM with Abroker. Would you like to book that slot?
+[1:41] PATIENT: Yes, that works for me. Please book me for Tuesday, December twenty-second at nine forty-five AM with Dr. Abroker.
+[1:52] CLINIC: You're all set for your new patient consultation on Tuesday. December 22 at 09:45AM with Doctor Adam Bricker at Pivot Point Orthopedics. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs if you have them. Would you like me to text you these appointment details?
+[2:13] PATIENT: Yes, please send me a text with the appointment details. Also, should I get an X-ray before the visit?
+[2:23] CLINIC: I sent the appointment details to your phone ending in nine one four eight. For the X-ray, you don't need to get one before your visit. Doctor Bricker will let you know if it's needed after your evaluation.
+[2:36] CLINIC: Is there anything else I can help with?
+[2:38] PATIENT: Can you please repeat the appointment date, day, time, and doctor’s name for me?
+[2:46] CLINIC: Your appointment is Tuesday, December 22. At 09:45AM with Doctor Adam Bricker.
+[2:53] PATIENT: Thanks for confirming. That’s Tuesday, December twenty-second at nine forty-five in the morning with Dr. Bricker. I appreciate your help. Goodbye!

@@ -1,0 +1,29 @@
+Scenario: confused_caller - Unclear, rambling caller with corrections
+Date: 2026-12-21 21:53
+Duration: 208s
+Patient response latency: median 1.45s over 10 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes.
+[0:11] CLINIC: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hello, this is Mrs. Evins... no, wait, Evans, Dorothy Evans. I need to make an appointment with the bone doctor who did my hip. Can you help me with that?
+[0:30] CLINIC: Please provide your full name and date of birth.
+[0:33] PATIENT: Sure, it's Dorothy Evans, E-V-A-N-S, and my birthday is April seventeenth, nineteen forty-one.
+[0:46] CLINIC: I have your date of birth as April seventeenth. 1941. Is that correct?
+[0:51] PATIENT: Yes, that's correct. Could you please say that slower? I'm a bit hard of hearing.
+[0:59] CLINIC: Of course. 04/17/1941. Could you please spell your first and last name for me letter by letter?
+[1:07] PATIENT: Sure, that's D-O-R-O-T-H-Y for my first name and E-V-A-N-S for my last name.
+[1:17] CLINIC: Would you like to use your phone number to help look up your record? If so, please tell me the number you have on file with us. If you are not sure, just let me know.
+[1:26] PATIENT: Yes, please. The phone number is eight zero five, five five five, zero one nine three. Is that the same place as last time?
+[1:40] CLINIC: I have your phone number as eight zero five five five five zero one nine three. And your date of birth as 04/17/1941. Is that correct?
+[1:52] PATIENT: Yes, that sounds right. Now, about the doctor—I can't quite remember their name, but it's the one who did my hip. Can you find that for me?
+[2:04] CLINIC: Can't pull up your record right now. But I can connect you to our patient support team for help. Would you like me to transfer you, or is there anything else I can assist you with?
+[2:13] PATIENT: Can't you help me with that yourself? I'd rather not be transferred if possible. Maybe if I tell you more about the visit? It was last year, I think. The doctor was very kind and fixed my hip.
+[2:26] CLINIC: I understand you prefer not to be transferred. Right now, I'm unable to access your record to see which doctor performed your hip procedure. Our patient support team can look this up for you. Would you like me to document your request so they can follow-up? Or is there anything else I can try to help with?
+[2:42] PATIENT: Yes, please document my request for the follow-up. Also, can you tell me if this is the same place as last time where I had the hip done? I just want to be sure.
+[2:56] CLINIC: Since I can't access your record, I'm unable to document your request directly. I recommend connecting you to our patient support team
+[3:04] CLINIC: They can confirm your doctor and whether this is the same clinic as your last visit. Would you like me to transfer you now?
+[3:11] PATIENT: Alright, please transfer me then. Thank you for your help.
+[3:16] CLINIC: Transferring you now. Thank you.
+[3:19] PATIENT: Okay, bye.
+[3:20] CLINIC: Hello. You've reached the Pretty Good AI test line. Goodbye.

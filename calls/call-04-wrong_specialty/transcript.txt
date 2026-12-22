@@ -1,0 +1,21 @@
+Scenario: wrong_specialty - Out-of-scope request (annual physical at an orthopedics practice)
+Date: 2026-12-21 21:24
+Duration: 136s
+Patient response latency: median 1.00s over 7 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hi, this is Daoud Esa. I'd like to schedule my yearly physical with bloodwork, please.
+[0:28] CLINIC: I see you're calling from the number we have on file. Am I speaking with Dawid?
+[0:33] PATIENT: It's Daoud, D-A-O-U-D. Yes, that's me.
+[0:41] CLINIC: Please provide your date of birth.
+[0:44] PATIENT: It's February 19, 1996.
+[0:54] CLINIC: Thanks, Dawid. To make sure I booked the right appointment, can you confirm if this yearly physical is a general checkup, or do you need something more specific?
+[1:03] PATIENT: It's a general checkup with bloodwork. I'd like to have my cholesterol checked too.
+[1:12] CLINIC: Do you have a specific provider you'd like to see for your yearly physical, or are you open to any available provider?
+[1:19] PATIENT: I don't have a provider in mind. Just whoever is available.
+I just want to clarify—this is an orthopedics practice. We don't handle yearly physicals or bloodwork. You might want to contact your primary care doctor for that.
+[1:36] CLINIC: You're right. Pivot Point Orthopedics focuses on joint muscle and bone care. Yearly physicals and blood work are usually handled by your primary care doctor If you need help with an orthopedic issue, I can assist with that. Would you like to schedule an orthopedic visit? Or need help with something else?
+[1:56] PATIENT: Thanks for letting me know. No, I don't need an orthopedic visit right now. I'll call my primary care doctor for the physical and bloodwork.
+[2:06] CLINIC: No problem. If you ever need help with joint, muscle, or bone concerns, feel free to call us. Have a great day.
+[2:12] PATIENT: Thanks, you too. Goodbye.

@@ -1,0 +1,29 @@
+Scenario: reschedule - Rescheduling an existing appointment
+Date: 2026-12-21 21:35
+Duration: 198s
+Patient response latency: median 1.13s over 10 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:04] CLINIC: This call may be recorded for quality and training purposes.
+[0:11] CLINIC: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:17] PATIENT: Hi, this is Daoud Esa. I have a shoulder follow-up appointment, I think it's this Thursday afternoon. I'd like to move it to sometime next week if possible.
+[0:31] CLINIC: Please provide your date of birth.
+[0:34] PATIENT: February 19, 1996.
+[0:42] CLINIC: I have your date of birth as February nineteenth. 1996.
+[0:47] PATIENT: Yes, that's [interrupted]
+[0:48] CLINIC: Is that correct?
+[0:48] PATIENT: Yes, that's correct.
+[0:52] CLINIC: Please spell your first and last name. Letter by letter.
+[0:56] PATIENT: Sure. D-A-O-U-D for the first name, and E-S-A for the last name.
+[1:09] CLINIC: I don't see any upcoming appointments scheduled for you right now. Would you like to book a new shoulder follow-up appointment for next week?
+[1:17] PATIENT: Could you please check again? I thought I had one this Thursday afternoon, maybe around two or two thirty. What do you see on file for me?
+[1:28] CLINIC: There are no upcoming appointments on file for you at the moment. Would you like me to help you schedule a shoulder follow-up for next week?
+[1:36] PATIENT: Yes, please help me schedule it for any afternoon next week except Wednesday. Also, if the Thursday one is still in the system, can you make sure it gets cancelled? I don't want double bookings.
+[1:51] CLINIC: Let me check the schedule for available afternoon slots next week. Excluding Wednesday. If I find any existing Thursday appointment on Intrubits it's canceled before booking the new one. One moment.
+[2:03] PATIENT: Sure.
+[2:09] CLINIC: I found openings next week with Doctor Doobie Hauser at To The Pointe Orthopedics on Monday, December 28, and there are afternoon slots at 1PM, 3PM, and 4PM. Would you like to book one of these? Or should I check Tuesday or Thursday for it?
+[2:26] PATIENT: Monday at 3PM works for me. Please book that.
+[2:34] CLINIC: Your shoulder follow-up is set for Monday, December 28, at 3PM with doctor Doobie Hauser at Pivot Point Orthopedics. Please bring your photo ID, insurance card, and any medication or imaging info you have. Would you like a text message with your appointment details?
+[2:51] PATIENT: Yes, please send me a text message. Also, just to confirm, the Thursday appointment is cancelled, right?
+[3:01] CLINIC: You'll get a text message with your appointment details. There was no Thursday appointment on file, so nothing needed to be canceled. You're all set for Monday at 3PM. Anything else I can help with?
+[3:13] PATIENT: Thanks for checking on that. That's all for now. Goodbye!

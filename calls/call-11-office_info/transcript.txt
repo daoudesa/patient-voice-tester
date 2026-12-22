@@ -1,0 +1,22 @@
+Scenario: office_info - Hours, location, and insurance questions
+Date: 2026-12-21 21:44
+Duration: 133s
+Patient response latency: median 1.44s over 8 turns
+Timestamps mark when each turn started, relative to the start of recording.ogg.
+
+[0:05] CLINIC: This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?
+[0:18] PATIENT: Hi, I'm Sarah Mitchell. I'm thinking about switching to your practice for a running injury. Could you tell me your office hours?
+[0:27] CLINIC: Can you please provide your date of birth?
+[0:30] PATIENT: Sure, it's October 22nd, 1995.
+[0:38] CLINIC: I have your date of birth as October 22 '95. Is that correct?
+[0:45] PATIENT: Yes, that's correct.
+[0:49] CLINIC: Please spell your first and last name, letter by letter.
+[0:54] PATIENT: Yes, my first name is S-A-R-A-H, and my last name is M-I-T-C-H-E-L-L.
+[1:05] CLINIC: Would you like to use your phone number to help look up your record? If so, please provide the number you have on file with us. If you are not sure, just let me know.
+[1:15] PATIENT: Yes, please use my phone number. It's eight-oh-five, five-five-five, zero-one-zero-one.
+[1:25] CLINIC: I have your phone number as eight zero five five five five zero one zero one and your date of birth as 10/22/1995. Is that correct?
+[1:37] PATIENT: Yes, that's correct.
+[1:44] CLINIC: I'm unable to find your record in our system. I'll connect you to our patient support team for further help. Please stay on the line. Transferring you now. Thank you.
+[1:54] PATIENT: Thank you. [interrupted]
+[1:55] CLINIC: Hello. You've reached the Pretty Good AI test line. Goodbye.
+[2:00] PATIENT: Actually, before I go, could you please tell me your office address and if there's parking available?
